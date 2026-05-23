@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Timesmp-RIx1.aternos.me",
-    "port": 54148,
+    "ip": "deadclocksmp.bedrock.minekeep.gg",
+    "port": 19132,
     "version": "1.20.1",
     "try-creative": false
   },
